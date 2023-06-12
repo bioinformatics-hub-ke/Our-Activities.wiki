@@ -1,1 +1,2 @@
-Welcome to the Workshops-Hackathons wiki!
+# All announcements
+Here are announcements
