@@ -1,4 +1,4 @@
-# BHKi Workshops
-We have conducted previous workshops on bioinformatics skills including bash, R, and more. Check them out here:
-YouTube links
+# Announcements
+We aim to do some trainings this year
+
 
