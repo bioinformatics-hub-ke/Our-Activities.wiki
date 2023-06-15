@@ -1,4 +1,9 @@
 # Our activities 
+We have done, are doing, and hope to do a lot to impact the bioinformatics space in Kenya, East Africa and Africa in general. Our goal is to create a skilled bioinformatics workforce through creating awareness and teaching. Check out our wiki pages for our activities.
+* Workshops 
+* Hackathons
+* Science cafe and ToolHub
+* Talks and Conferences
 
 ## Latest news
 ### June project: The ToolHub
