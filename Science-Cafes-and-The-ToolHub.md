@@ -9,3 +9,7 @@ You can apply to present in the science cafe by filling out our contact us form 
 
 
 # Tool Hub
+We run very many analyses as bioinformaticians, and there are multiple tools developed to run these analyses. The tools selected are influenced by many factors such as computational power, type of data, expected results, time, and more. For the ToolHub program, the goal is to go through different analysis workflows specifically looking at the tools available for each step with their pros and cons, and at the end of the session, participants come out knowing where to start with resources available to them.
+
+## The RNASeq ToolHub
+This June we will be having a session on all things RNASeq analysis tools. Details to follow soon.  
