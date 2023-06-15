@@ -17,7 +17,12 @@ https://youtube.com/playlist?list=PLobcy9_z_m5MPjZG3Qpn9aZN707263xWe
 We also recommend the Simon Cockell lockdown learning channel for a deeper dive into the introduction, building up to intermediate skills:
 https://youtube.com/playlist?list=PLobcy9_z_m5MPjZG3Qpn9aZN707263xWe
 
-## Everything Open Science
+## Data analysis and visualization with R
+R is one of the most important tools in any bioinformaticians toolboxes. We conducted a 2 day R workshop. Check out the videos for a crash course into R:
+Day 1: https://youtu.be/SEuuObueFdY
+Day 2: https://youtu.be/P3H8tIfdClo
+
+## An Intro to Open Science
 We also did a series on Open Science and the basics every bioinformatician and researcher should have in mind. Check out the playlist:
 https://youtube.com/playlist?list=PLobcy9_z_m5MEEdz7Ak0B6kJfH2gZ9cLx
 
